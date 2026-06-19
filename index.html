@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora Digitals — We Grow Brands Online</title>
+<meta name="description" content="Nexora Digitals is a premium digital marketing agency helping businesses grow through SEO, Google Ads, Meta Ads, Social Media, and Web Development.">
+<meta property="og:title" content="Nexora Digitals — We Grow Brands Online">
+<meta property="og:description" content="Grow Smarter. Scale Faster. Real results for real businesses.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,wght@0,300;0,700;1,300;1,700&display=swap" rel="stylesheet">
+<style>
+/* ─── RESET & BASE ─── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:#1a1a2e;overflow-x:hidden;line-height:1.6}
+
+/* ─── TOKENS ─── */
+:root{
+  --ink:#1a1a2e;
+  --ink-soft:#4a4a6a;
+  --ink-faint:#8888aa;
+  --cream:#faf8f5;
+  --coral:#ff5f3d;
+  --coral-light:#fff3f0;
+  --violet:#6c47ff;
+  --violet-light:#f0ecff;
+  --mint:#00c9a7;
+  --sky:#3b9eff;
+  --yellow:#ffbe0b;
+  --border:#ebebf5;
+  --white:#ffffff;
+  --shadow-sm:0 2px 12px rgba(26,26,46,.07);
+  --shadow-md:0 8px 32px rgba(26,26,46,.1);
+  --shadow-lg:0 20px 60px rgba(26,26,46,.14);
+  --r-sm:12px;--r-md:20px;--r-lg:32px;--r-pill:999px;
+}
+
+/* ─── TYPOGRAPHY ─── */
+.display{font-family:'Fraunces',serif;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+.display-italic{font-family:'Fraunces',serif;font-style:italic;font-weight:300;line-height:1.2}
+h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:700;line-height:1.15;letter-spacing:-.02em}
+p{color:var(--ink-soft);line-height:1.72}
+
+/* ─── UTILITY ─── */
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:var(--r-pill)}
+.tag-coral{background:var(--coral-light);color:var(--coral)}
+.tag-violet{background:var(--violet-light);color:var(--violet)}
+.tag-mint{background:#e6fff9;color:#009c80}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:var(--r-pill);font-size:.92rem;font-weight:700;font-family:'Plus Jakarta Sans',sans-serif;cursor:pointer;border:none;text-decoration:none;transition:all .22s cubic-bezier(.4,0,.2,1)}
+.btn-primary{background:var(--coral);color:#fff;box-shadow:0 4px 20px rgba(255,95,61,.3)}
+.btn-primary:hover{background:#e8441e;transform:translateY(-2px);box-shadow:0 8px 28px rgba(255,95,61,.38)}
+.btn-outline{background:transparent;color:var(--ink);border:2px solid var(--border)}
+.btn-outline:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--cream);transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;transition:all .3s}
+nav.stuck{background:rgba(255,255,255,.94);backdrop-filter:blur(16px);box-shadow:var(--shadow-sm)}
+.nav-logo{font-family:'Fraunces',serif;font-size:1.35rem;font-weight:700;color:var(--ink);text-decoration:none}
+.nav-logo span{color:var(--coral)}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links a{font-size:.88rem;font-weight:600;color:var(--ink-soft);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--coral)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{width:22px;height:2px;background:var(--ink);border-radius:2px;display:block;transition:all .3s}
+.mob-menu{display:none;position:fixed;inset:0;background:#fff;z-index:90;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:80px 24px}
+.mob-menu.open{display:flex}
+.mob-menu a{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:var(--ink);text-decoration:none}
+
+/* ─── HERO ─── */
+#hero{min-height:100vh;background:var(--cream);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:48px;padding:100px 80px 60px;position:relative;overflow:hidden}
+.hero-bg-shape{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;z-index:0}
+.hero-shape-1{width:500px;height:500px;background:rgba(108,71,255,.07);top:-100px;right:-80px}
+.hero-shape-2{width:300px;height:300px;background:rgba(255,95,61,.07);bottom:80px;left:-60px}
+.hero-left{position:relative;z-index:1}
+.hero-eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.hero-dot{width:8px;height:8px;background:var(--coral);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-eyebrow-text{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--coral)}
+.hero-left h1{font-size:clamp(2.6rem,4.5vw,3.9rem);color:var(--ink);margin-bottom:20px}
+.hero-left h1 em{font-style:italic;font-weight:300;color:var(--coral)}
+.hero-left p{font-size:1.05rem;color:var(--ink-soft);max-width:440px;margin-bottom:36px}
+.hero-cta-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:52px}
+.hero-proof{display:flex;align-items:center;gap:16px;padding-top:20px;border-top:1px solid var(--border)}
+.proof-avatars{display:flex}
+.proof-avatars span{width:34px;height:34px;border-radius:50%;border:2px solid #fff;margin-left:-10px;background:var(--coral);display:inline-flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;color:#fff;flex-shrink:0}
+.proof-avatars span:first-child{margin-left:0;background:#6c47ff}
+.proof-avatars span:nth-child(2){background:#00c9a7}
+.proof-avatars span:nth-child(3){background:#ffbe0b;color:var(--ink)}
+.proof-text{font-size:.83rem;color:var(--ink-soft)}<br>
+.proof-text strong{color:var(--ink);font-weight:700}
+.hero-right{position:relative;z-index:1}
+.hero-img-wrap{position:relative}
+.hero-main-img{width:100%;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;object-fit:cover}
+.hero-img-placeholder{width:100%;aspect-ratio:4/5;border-radius:var(--r-lg);background:linear-gradient(145deg,#f0ecff 0%,#ffe8e3 50%,#e6fff9 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;position:relative;overflow:hidden}
+.hero-img-inner-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:28px;width:100%}
+.hero-img-card{background:#fff;border-radius:var(--r-sm);padding:16px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:6px}
+.hic-icon{font-size:1.6rem}
+.hic-label{font-size:.72rem;color:var(--ink-faint);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.hic-val{font-family:'Fraunces',serif;font-size:1.4rem;font-weight:700;color:var(--ink)}
+.hic-growth{font-size:.75rem;color:#00c9a7;font-weight:700}
+.hero-float-badge{position:absolute;background:#fff;border-radius:var(--r-md);padding:12px 16px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:10px}
+.float-1{bottom:24px;left:-28px;animation:float 4s ease-in-out infinite}
+.float-2{top:32px;right:-20px;animation:float 4s ease-in-out infinite 2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fbadge-icon{font-size:1.4rem}
+.fbadge-text strong{display:block;font-size:.82rem;font-weight:700;color:var(--ink)}
+.fbadge-text span{font-size:.72rem;color:var(--ink-faint)}
+
+/* ─── SECTION COMMON ─── */
+.section{padding:96px 0}
+.section-header{margin-bottom:56px}
+.section-header.center{text-align:center}
+.section-header.center .section-sub{margin:0 auto;max-width:520px}
+.section-tag{margin-bottom:14px}
+.section-title{font-size:clamp(1.9rem,3.2vw,2.8rem);color:var(--ink);margin-bottom:14px}
+.section-title em{font-style:italic;color:var(--coral);font-weight:300}
+.section-sub{font-size:1rem;color:var(--ink-soft);max-width:480px;line-height:1.72}
+
+/* ─── CLIENTS STRIP ─── */
+.clients-strip{background:#fff;padding:40px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.clients-label{text-align:center;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:28px}
+.clients-row{display:flex;align-items:center;justify-content:center;gap:52px;flex-wrap:wrap}
+.client-name{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:700;color:#c0c0d8;transition:color .2s;cursor:default}
+.client-name:hover{color:var(--ink)}
+
+/* ─── SERVICES ─── */
+#services{background:#fff}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc-card{border-radius:var(--r-md);padding:32px;border:1.5px solid var(--border);transition:all .25s;position:relative;overflow:hidden;background:#fff}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--accent,var(--coral));transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.svc-card:hover{box-shadow:var(--shadow-md);transform:translateY(-4px);border-color:transparent}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-icon-wrap{width:56px;height:56px;border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px}
+.svc-name{font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:8px;font-family:'Fraunces',serif}
+.svc-desc{font-size:.87rem;color:var(--ink-soft);line-height:1.68;margin-bottom:18px}
+.svc-link{font-size:.82rem;font-weight:700;color:var(--coral);text-decoration:none;display:inline-flex;align-items:center;gap:5px;transition:gap .2s}
+.svc-card:hover .svc-link{gap:10px}
+
+/* ─── ABOUT/VISUAL SPLIT ─── */
+#about{background:var(--cream)}
+.about-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about-visual{position:relative}
+.about-img{width:100%;border-radius:var(--r-lg);aspect-ratio:1;background:linear-gradient(135deg,#6c47ff 0%,#ff5f3d 50%,#00c9a7 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.about-img-inner{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:32px;width:100%}
+.about-stat-card{background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-radius:var(--r-sm);padding:20px;display:flex;flex-direction:column;gap:4px}
+.asc-num{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:var(--ink);line-height:1}
+.asc-lbl{font-size:.75rem;color:var(--ink-soft);font-weight:500}
+.about-badge{position:absolute;bottom:-18px;right:-18px;background:#fff;border-radius:var(--r-md);padding:16px 20px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:12px}
+.ab-emoji{font-size:1.8rem}
+.ab-text strong{display:block;font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:var(--ink)}
+.ab-text span{font-size:.75rem;color:var(--ink-faint)}
+.about-text .tag{margin-bottom:18px}
+.about-text h2{margin-bottom:16px}
+.about-text > p{margin-bottom:28px}
+.about-pillars{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.pillar{display:flex;align-items:flex-start;gap:12px;padding:16px;background:#fff;border-radius:var(--r-sm);border:1.5px solid var(--border)}
+.pillar-icon{font-size:1.2rem;flex-shrink:0;margin-top:2px}
+.pillar strong{display:block;font-size:.9rem;font-weight:700;color:var(--ink);margin-bottom:2px}
+.pillar span{font-size:.82rem;color:var(--ink-soft)}
+
+/* ─── PROCESS ─── */
+#process{background:#fff}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+.process-steps::before{content:'';position:absolute;top:32px;left:10%;right:10%;height:1.5px;background:var(--border);z-index:0}
+.step{position:relative;z-index:1;text-align:center;padding:28px 20px;background:#fff;border-radius:var(--r-md);border:1.5px solid var(--border);transition:all .25s}
+.step:hover{box-shadow:var(--shadow-md);border-color:transparent;transform:translateY(-4px)}
+.step-num{width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;transition:background .25s}
+.step:hover .step-num{background:var(--coral)}
+.step h4{font-size:.95rem;font-weight:700;color:var(--ink);margin-bottom:6px}
+.step p{font-size:.82rem;color:var(--ink-soft);line-height:1.6}
+
+/* ─── PORTFOLIO ─── */
+#portfolio{background:var(--cream)}
+.portfolio-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
+.pf-btn{padding:7px 18px;border-radius:var(--r-pill);font-size:.82rem;font-weight:600;background:#fff;border:1.5px solid var(--border);color:var(--ink-soft);cursor:pointer;transition:all .2s;font-family:'Plus Jakarta Sans',sans-serif}
+.pf-btn.active,.pf-btn:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pf-item{border-radius:var(--r-md);overflow:hidden;position:relative;aspect-ratio:4/3;cursor:pointer;background:var(--border)}
+.pf-thumb{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:transform .4s}
+.pf-item:hover .pf-thumb{transform:scale(1.04)}
+.pf-icon{font-size:2.8rem}
+.pf-caption{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,26,46,.9) 0%,transparent 55%);opacity:0;transition:opacity .3s;display:flex;flex-direction:column;justify-content:flex-end;padding:20px}
+.pf-item:hover .pf-caption{opacity:1}
+.pf-cap-title{font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:#fff;margin-bottom:4px}
+.pf-cap-tag{font-size:.76rem;color:rgba(255,255,255,.65);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.pf-item-large{grid-column:span 2}
+
+/* ─── RESULTS/NUMBERS ─── */
+#results{background:var(--ink);padding:80px 0}
+.results-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.results-text h2{color:#fff;margin-bottom:16px}
+.results-text p{color:rgba(255,255,255,.6);margin-bottom:32px}
+.results-nums{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rnum{padding:24px;border-radius:var(--r-md);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.rnum-val{font-family:'Fraunces',serif;font-size:2.4rem;font-weight:700;color:var(--coral);line-height:1;margin-bottom:4px}
+.rnum-lbl{font-size:.82rem;color:rgba(255,255,255,.55);font-weight:500}
+.results-cards{display:flex;flex-direction:column;gap:14px}
+.rcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-md);padding:22px 24px;display:flex;align-items:center;gap:18px}
+.rcard-icon{width:44px;height:44px;border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.rcard-text strong{display:block;font-size:.9rem;font-weight:700;color:#fff;margin-bottom:2px}
+.rcard-text span{font-size:.8rem;color:rgba(255,255,255,.5)}
+.rcard-arrow{margin-left:auto;color:rgba(255,255,255,.3);font-size:.9rem}
+.bar-row{margin-top:10px;height:5px;background:rgba(255,255,255,.1);border-radius:3px;overflow:hidden}
+.bar-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--coral),var(--violet));transition:width 1.2s ease}
+
+/* ─── TESTIMONIALS ─── */
+#testimonials{background:#fff}
+.testi-wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.testi-card{background:var(--cream);border-radius:var(--r-md);padding:28px;border:1.5px solid var(--border);transition:all .25s;display:flex;flex-direction:column;gap:18px}
+.testi-card:hover{box-shadow:var(--shadow-md);border-color:transparent;transform:translateY(-3px)}
+.testi-card.featured{background:var(--ink);border-color:var(--ink)}
+.testi-stars{display:flex;gap:2px}
+.tstar{color:#ffbe0b;font-size:.9rem}
+.testi-quote{font-size:.9rem;color:var(--ink-soft);line-height:1.72;font-style:italic}.testi-card.featured .testi-quote{color:rgba(255,255,255,.7)}
+.testi-person{display:flex;align-items:center;gap:12px;margin-top:auto}
+.testi-avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;color:#fff;flex-shrink:0}
+.tpname{font-size:.88rem;font-weight:700;color:var(--ink);display:block}.testi-card.featured .tpname{color:#fff}
+.tpco{font-size:.76rem;color:var(--ink-faint)}.testi-card.featured .tpco{color:rgba(255,255,255,.5)}
+
+/* ─── SERVICES DEEP ─── */
+#services-deep{background:var(--cream)}
+.deep-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.deep-card{background:#fff;border-radius:var(--r-md);padding:32px 36px;border:1.5px solid var(--border);display:flex;gap:24px;align-items:flex-start;transition:all .25s}
+.deep-card:hover{box-shadow:var(--shadow-md);border-color:transparent;transform:translateY(-3px)}
+.deep-icon{font-size:2rem;flex-shrink:0;width:52px;height:52px;display:flex;align-items:center;justify-content:center;border-radius:var(--r-sm)}
+.deep-body h4{font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:6px;font-family:'Fraunces',serif}
+.deep-body p{font-size:.85rem;color:var(--ink-soft);line-height:1.65;margin-bottom:14px}
+.deep-tags{display:flex;gap:6px;flex-wrap:wrap}
+.dtag{background:var(--border);color:var(--ink-soft);font-size:.72rem;font-weight:600;padding:3px 10px;border-radius:var(--r-pill)}
+
+/* ─── TEAM ─── */
+#team{background:#fff}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.team-card{border-radius:var(--r-md);overflow:hidden;border:1.5px solid var(--border);transition:all .25s;background:#fff}
+.team-card:hover{box-shadow:var(--shadow-md);border-color:transparent;transform:translateY(-4px)}
+.team-face{aspect-ratio:1;background:linear-gradient(135deg,var(--bg1,#f0ecff),var(--bg2,#ffe8e3));display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative}
+.team-role-pill{position:absolute;bottom:12px;left:12px;background:rgba(255,255,255,.9);border-radius:var(--r-pill);padding:4px 12px;font-size:.72rem;font-weight:700;color:var(--ink)}
+.team-info{padding:18px 20px}
+.team-name{font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:2px}
+.team-title{font-size:.8rem;color:var(--ink-faint);margin-bottom:12px}
+.team-socials{display:flex;gap:6px}
+.tsoc{width:28px;height:28px;border-radius:8px;background:var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.7rem;color:var(--ink-soft);transition:all .2s}
+.tsoc:hover{background:var(--coral);color:#fff}
+
+/* ─── FAQ ─── */
+#faq{background:var(--cream)}
+.faq-layout{display:grid;grid-template-columns:1fr 1.6fr;gap:80px;align-items:start}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+.faq-item{background:#fff;border-radius:var(--r-sm);border:1.5px solid var(--border);overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--coral)}
+.faq-q{padding:18px 20px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;font-size:.92rem;color:var(--ink)}
+.faq-chevron{width:24px;height:24px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .25s;font-size:.7rem;color:var(--ink-soft)}
+.faq-item.open .faq-chevron{background:var(--coral);color:#fff;transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.open .faq-a{max-height:200px}
+.faq-a-inner{padding:0 20px 18px;font-size:.87rem;color:var(--ink-soft);line-height:1.72}
+.faq-cta-box{background:var(--ink);border-radius:var(--r-lg);padding:36px;color:#fff;display:flex;flex-direction:column;gap:16px;position:sticky;top:90px}
+.faq-cta-box h3{font-size:1.4rem;color:#fff;margin:0}
+.faq-cta-box p{color:rgba(255,255,255,.6);font-size:.9rem;margin:0}
+
+/* ─── CONTACT ─── */
+#contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:0}
+.contact-info h2{margin-bottom:14px}
+.contact-info > p{margin-bottom:36px}
+.cinfo-items{display:flex;flex-direction:column;gap:18px;margin-bottom:36px}
+.ci{display:flex;align-items:flex-start;gap:14px}
+.ci-ico{width:42px;height:42px;border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;background:var(--coral-light)}
+.ci-txt strong{display:block;font-size:.88rem;font-weight:700;color:var(--ink);margin-bottom:1px}
+.ci-txt span{font-size:.83rem;color:var(--ink-soft)}
+.contact-socials{display:flex;gap:8px}
+.csoc{width:36px;height:36px;border-radius:var(--r-sm);background:var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.78rem;color:var(--ink-soft);font-weight:700;transition:all .2s}
+.csoc:hover{background:var(--coral);color:#fff}
+.contact-form-box{background:var(--cream);border-radius:var(--r-lg);padding:40px;border:1.5px solid var(--border)}
+.form-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fgroup{margin-bottom:14px;display:flex;flex-direction:column;gap:5px}
+.fgroup label{font-size:.82rem;font-weight:700;color:var(--ink)}
+.finput{background:#fff;border:1.5px solid var(--border);border-radius:var(--r-sm);padding:11px 14px;font-size:.9rem;font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);transition:border-color .2s;outline:none;width:100%}
+.finput:focus{border-color:var(--coral)}
+.finput::placeholder{color:var(--ink-faint)}
+textarea.finput{resize:vertical;min-height:100px}
+.form-submit{width:100%;margin-top:6px}
+
+/* ─── FOOTER ─── */
+footer{background:var(--ink);padding:64px 0 28px;color:#fff}
+.footer-top{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand p{font-size:.85rem;color:rgba(255,255,255,.5);line-height:1.72;margin:12px 0 20px}
+.footer-brand-name{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:700;color:#fff;text-decoration:none}
+.footer-brand-name span{color:var(--coral)}
+.footer-socials{display:flex;gap:8px}
+.fsoc{width:32px;height:32px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.72rem;color:rgba(255,255,255,.5);font-weight:700;transition:all .2s}
+.fsoc:hover{background:var(--coral);color:#fff}
+.footer-col h5{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:16px}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links a{text-decoration:none;font-size:.86rem;color:rgba(255,255,255,.5);transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:rgba(255,255,255,.35);flex-wrap:wrap;gap:12px}
+
+/* ─── WA BUTTON ─── */
+#wa-btn{position:fixed;bottom:28px;right:28px;width:54px;height:54px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:200;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s}
+#wa-btn:hover{transform:scale(1.1)}
+#wa-btn svg{width:26px;height:26px;fill:#fff}
+#back-top{position:fixed;bottom:96px;right:28px;width:44px;height:44px;background:var(--ink);border:none;border-radius:50%;color:#fff;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:all .3s;z-index:200;box-shadow:var(--shadow-sm)}
+#back-top.show{opacity:1}
+#back-top:hover{background:var(--coral)}
+#scroll-bar{position:fixed;top:0;left:0;height:3px;background:var(--coral);z-index:999;transition:width .1s;width:0%}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){
+  #hero{grid-template-columns:1fr;padding:100px 40px 60px;text-align:center}
+  .hero-left p{max-width:100%}
+  .hero-cta-row{justify-content:center}
+  .hero-proof{justify-content:center}
+  .hero-right{display:none}
+  .services-grid,.team-grid{grid-template-columns:repeat(2,1fr)}
+  .process-steps{grid-template-columns:repeat(2,1fr)}
+  .process-steps::before{display:none}
+  .testi-wrap{grid-template-columns:1fr 1fr}
+  .testi-wrap .testi-card:last-child{display:none}
+  .footer-top{grid-template-columns:1fr 1fr;gap:32px}
+}
+@media(max-width:768px){
+  .nav-links,.nav-right .btn{display:none}
+  .hamburger{display:flex}
+  #hero{padding:90px 20px 50px}
+  .section{padding:64px 0}
+  .services-grid,.team-grid,.deep-grid,.testi-wrap,.results-inner,.about-split,.contact-grid,.faq-layout{grid-template-columns:1fr}
+  .portfolio-grid{grid-template-columns:1fr 1fr}
+  .pf-item-large{grid-column:span 2}
+  .about-badge{right:0;bottom:-14px}
+  .form-pair{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .clients-row{gap:28px}
+  .process-steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .portfolio-grid,.process-steps{grid-template-columns:1fr}
+  .pf-item-large{grid-column:span 1}
+}
+</style>
+</head>
+<body>
+
+<div id="scroll-bar"></div>
+
+<!-- WhatsApp -->
+<a id="wa-btn" href="https://wa.me/919876543210" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<button id="back-top" onclick="scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#portfolio" onclick="closeMob()">Work</a>
+  <a href="#testimonials" onclick="closeMob()">Clients</a>
+  <a href="#pricing" onclick="closeMob()">Pricing</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">Nexora<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#testimonials">Clients</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="tel:+919876543210" class="btn btn-outline" style="padding:10px 20px;font-size:.83rem">📞 Call Us</a>
+    <a href="#contact" class="btn btn-primary" style="padding:10px 20px;font-size:.83rem">Free Audit</a>
+    <button class="hamburger" onclick="toggleMob()" id="hamBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ════ HERO ════ -->
+<section id="hero">
+  <div class="hero-bg-shape hero-shape-1"></div>
+  <div class="hero-bg-shape hero-shape-2"></div>
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="hero-dot"></div>
+      <span class="hero-eyebrow-text">India's trusted growth agency</span>
+    </div>
+    <h1>We grow brands<br><em>online,</em> with results<br>you can measure.</h1>
+    <p>Nexora Digitals helps ambitious businesses in India and beyond attract more customers, spend less on ads, and build a brand people remember — through SEO, paid ads, social media, and stunning websites.</p>
+    <div class="hero-cta-row">
+      <a href="#contact" class="btn btn-primary">Get a Free Strategy Call ↗</a>
+      <a href="#portfolio" class="btn btn-outline">See Our Work</a>
+    </div>
+    <div class="hero-proof">
+      <div class="proof-avatars">
+        <span>RK</span><span>SP</span><span>AM</span><span>VN</span>
+      </div>
+      <div class="proof-text">
+        <strong>500+ happy clients</strong><br>across 12 industries in India
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <div class="hero-img-placeholder">
+        <div class="hero-img-inner-grid">
+          <div class="hero-img-card">
+            <span class="hic-icon">📈</span>
+            <span class="hic-label">Organic Traffic</span>
+            <span class="hic-val">+347%</span>
+            <span class="hic-growth">↑ vs last year</span>
+          </div>
+          <div class="hero-img-card">
+            <span class="hic-icon">🎯</span>
+            <span class="hic-label">Ad ROAS</span>
+            <span class="hic-val">8.4×</span>
+            <span class="hic-growth">avg. return</span>
+          </div>
+          <div class="hero-img-card">
+            <span class="hic-icon">🧲</span>
+            <span class="hic-label">Leads / Month</span>
+            <span class="hic-val">500+</span>
+            <span class="hic-growth">@ ₹120 CPL</span>
+          </div>
+          <div class="hero-img-card">
+            <span class="hic-icon">🏆</span>
+            <span class="hic-label">Client Retention</span>
+            <span class="hic-val">98%</span>
+            <span class="hic-growth">since 2012</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-float-badge float-1">
+        <span class="fbadge-icon">⭐</span>
+        <div class="fbadge-text">
+          <strong>4.9 / 5 rating</strong>
+          <span>from 200+ reviews</span>
+        </div>
+      </div>
+      <div class="hero-float-badge float-2">
+        <span class="fbadge-icon">🚀</span>
+        <div class="fbadge-text">
+          <strong>Live in 2 weeks</strong>
+          <span>fast project start</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ CLIENTS ════ -->
+<div class="clients-strip">
+  <p class="clients-label">Trusted by growing businesses across India</p>
+  <div class="clients-row">
+    <span class="client-name">TechVision</span>
+    <span class="client-name">GrowthHub</span>
+    <span class="client-name">UrbanNest</span>
+    <span class="client-name">FinPro</span>
+    <span class="client-name">EduMax</span>
+    <span class="client-name">HealthFirst</span>
+    <span class="client-name">StyleCo</span>
+    <span class="client-name">RetailPro</span>
+  </div>
+</div>
+
+<!-- ════ SERVICES ════ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag tag-coral section-tag">What we do</span>
+      <h2 class="section-title">Everything your brand needs<br>to <em>win online</em></h2>
+      <p class="section-sub">We're not a jack-of-all-trades. We've built real expertise in the channels that actually move revenue for Indian businesses.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card reveal" style="--accent:#ff5f3d">
+        <div class="svc-icon-wrap" style="background:#fff3f0">🔍</div>
+        <div class="svc-name">Search Engine Optimisation</div>
+        <p class="svc-desc">Get found on Google when people search for exactly what you offer. We handle everything — technical fixes, content, and links that actually move rankings.</p>
+        <a href="#contact" class="svc-link">Learn more →</a>
+      </div>
+      <div class="svc-card reveal" style="--accent:#6c47ff">
+        <div class="svc-icon-wrap" style="background:#f0ecff">🎯</div>
+        <div class="svc-name">Google Ads</div>
+        <p class="svc-desc">Run search, display, and shopping ads that bring in qualified buyers — not just clicks. Our average client sees 8× return on their ad spend.</p>
+        <a href="#contact" class="svc-link">Learn more →</a>
+      </div>
+      <div class="svc-card reveal" style="--accent:#ec4899">
+        <div class="svc-icon-wrap" style="background:#fdf2f8">📣</div>
+        <div class="svc-name">Meta Ads (Facebook & Instagram)</div>
+        <p class="svc-desc">Reach the right audience on social media with creative campaigns that stop the scroll, build desire, and turn followers into paying customers.</p>
+        <a href="#contact" class="svc-link">Learn more →</a>
+      </div>
+      <div class="svc-card reveal" style="--accent:#00c9a7">
+        <div class="svc-icon-wrap" style="background:#e6fff9">📱</div>
+        <div class="svc-name">Social Media Marketing</div>
+        <p class="svc-desc">Consistent, on-brand content for Instagram, LinkedIn, and YouTube — planned, created, and posted for you so you can focus on running your business.</p>
+        <a href="#contact" class="svc-link">Learn more →</a>
+      </div>
+      <div class="svc-card reveal" style="--accent:#6c47ff">
+        <div class="svc-icon-wrap" style="background:#f0ecff">💻</div>
+        <div class="svc-name">Website Design & Development</div>
+        <p class="svc-desc">Fast, beautiful websites built to convert visitors into leads. From landing pages to full ecommerce builds — mobile-first, SEO-ready, and delivered in weeks.</p>
+        <a href="#contact" class="svc-link">Learn more →</a>
+      </div>
+      <div class="svc-card reveal" style="--accent:#ffbe0b">
+        <div class="svc-icon-wrap" style="background:#fffbeb">✨</div>
+        <div class="svc-name">Brand Identity & Design</div>
+        <p class="svc-desc">Logo, colours, fonts, and a visual system that makes your business look credible and consistent everywhere — from business cards to Instagram Stories.</p>
+        <a href="#contact" class="svc-link">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ ABOUT ════ -->
+<section class="section" id="about" style="background:var(--cream)">
+  <div class="container">
+    <div class="about-split">
+      <div class="about-visual reveal">
+        <div class="about-img">
+          <div class="about-img-inner">
+            <div class="about-stat-card">
+              <span class="asc-num">12+</span>
+              <span class="asc-lbl">Years in business</span>
+            </div>
+            <div class="about-stat-card">
+              <span class="asc-num">500+</span>
+              <span class="asc-lbl">Brands grown</span>
+            </div>
+            <div class="about-stat-card">
+              <span class="asc-num">₹50Cr</span>
+              <span class="asc-lbl">Revenue generated</span>
+            </div>
+            <div class="about-stat-card">
+              <span class="asc-num">42</span>
+              <span class="asc-lbl">Team members</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="ab-emoji">🏆</span>
+          <div class="ab-text">
+            <strong>Google Premier Partner</strong>
+            <span>Top 3% of agencies in India</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="tag tag-violet" style="margin-bottom:18px">Who we are</span>
+        <h2 class="section-title">We care more about your<br>growth than <em>awards.</em></h2>
+        <p style="margin-bottom:24px">Founded in 2012 in Mumbai, Nexora Digitals started as a small SEO team that believed in one thing: honest work, transparent numbers, and results you can actually bank on. Today we're a team of 42 marketers, designers, and developers serving 500+ businesses.</p>
+        <p style="margin-bottom:32px">We're not trying to impress you with jargon. We want to show you what we've done for businesses just like yours — and then do the same for you.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">🔍</span>
+            <div>
+              <strong>Always transparent</strong>
+              <span>You get full access to your data, reports, and ad accounts — always.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">📊</span>
+            <div>
+              <strong>Results we can show you</strong>
+              <span>Every campaign has a clear goal, and we report on what matters: revenue.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🤝</span>
+            <div>
+              <strong>A real dedicated team</strong>
+              <span>Not a call centre. One account manager, one creative lead, one you can call.</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Let's talk about your brand →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ HOW WE WORK ════ -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-header center reveal">
+      <span class="tag tag-mint section-tag">How it works</span>
+      <h2 class="section-title">From first call to <em>first result</em></h2>
+      <p class="section-sub">We keep it simple. No long onboarding, no confusing processes. Here's exactly what happens when you work with us.</p>
+    </div>
+    <div class="process-steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h4>Free Strategy Call</h4>
+        <p>We learn about your business, your goals, and what hasn't worked before. No pressure, just a conversation.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <h4>Custom Plan & Proposal</h4>
+        <p>We build a tailored plan with clear goals, timelines, and pricing. You'll know exactly what to expect before signing anything.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <h4>We Get to Work</h4>
+        <p>Your dedicated team launches campaigns, creates content, and optimises every channel — fast, without cutting corners.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">4</div>
+        <h4>You See Results</h4>
+        <p>Weekly reports, monthly strategy reviews, and real conversations about what's working and what we'll do next.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ PORTFOLIO ════ -->
+<section class="section" id="portfolio" style="background:var(--cream)">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag tag-coral section-tag">Our work</span>
+      <h2 class="section-title">Projects we're <em>proud of</em></h2>
+      <p class="section-sub">A look at some of the brands we've helped grow. The numbers are real — ask us for the full story.</p>
+    </div>
+    <div class="portfolio-filters reveal">
+      <button class="pf-btn active" onclick="filterPf('all',this)">All</button>
+      <button class="pf-btn" onclick="filterPf('seo',this)">SEO</button>
+      <button class="pf-btn" onclick="filterPf('ads',this)">Paid Ads</button>
+      <button class="pf-btn" onclick="filterPf('web',this)">Web Design</button>
+      <button class="pf-btn" onclick="filterPf('brand',this)">Branding</button>
+    </div>
+    <div class="portfolio-grid" id="pfGrid">
+      <div class="pf-item pf-item-large" data-cat="seo" style="background:linear-gradient(135deg,#e8f4ff,#dbeafe)">
+        <div class="pf-thumb"><span class="pf-icon">🔍</span><span style="font-size:.85rem;color:var(--ink-soft);font-weight:600">TechVision — SEO</span></div>
+        <div class="pf-caption">
+          <div class="pf-cap-title">TechVision — Organic Domination</div>
+          <div class="pf-cap-tag">SEO • +420% traffic in 5 months</div>
+        </div>
+      </div>
+      <div class="pf-item" data-cat="ads" style="background:linear-gradient(135deg,#f0ecff,#ede9fe)">
+        <div class="pf-thumb"><span class="pf-icon">🎯</span><span style="font-size:.85rem;color:var(--ink-soft);font-weight:600">FinPro — Google Ads</span></div>
+        <div class="pf-caption">
+          <div class="pf-cap-title">FinPro — 9.2× ROAS</div>
+          <div class="pf-cap-tag">Google Ads • ₹18L monthly profit</div>
+        </div>
+      </div>
+      <div class="pf-item" data-cat="web" style="background:linear-gradient(135deg,#fdf2f8,#fce7f3)">
+        <div class="pf-thumb"><span class="pf-icon">💻</span><span style="font-size:.85rem;color:var(--ink-soft);font-weight:600">UrbanNest — Website</span></div>
+        <div class="pf-caption">
+          <div class="pf-cap-title">UrbanNest E-commerce</div>
+          <div class="pf-cap-tag">Web Dev • +180% conversion rate</div>
+        </div>
+      </div>
+      <div class="pf-item" data-cat="brand" style="background:linear-gradient(135deg,#fffbeb,#fef3c7)">
+        <div class="pf-thumb"><span class="pf-icon">✨</span><span style="font-size:.85rem;color:var(--ink-soft);font-weight:600">StyleCo — Rebrand</span></div>
+        <div class="pf-caption">
+          <div class="pf-cap-title">StyleCo — Complete Rebrand</div>
+          <div class="pf-cap-tag">Branding • Brand value 3×</div>
+        </div>
+      </div>
+      <div class="pf-item pf-item-large" data-cat="ads" style="background:linear-gradient(135deg,#e6fff9,#ccfbf1)">
+        <div class="pf-thumb"><span class="pf-icon">📣</span><span style="font-size:.85rem;color:var(--ink-soft);font-weight:600">HealthFirst — Meta Ads</span></div>
+        <div class="pf-caption">
+          <div class="pf-cap-title">HealthFirst — Lead Generation</div>
+          <div class="pf-cap-tag">Meta Ads • 500 leads/month @ ₹120</div>
+        </div>
+      </div>
+      <div class="pf-item" data-cat="seo" style="background:linear-gradient(135deg,#fff3f0,#ffe4dd)">
+        <div class="pf-thumb"><span class="pf-icon">📱</span><span style="font-size:.85rem;color:var(--ink-soft);font-weight:600">EduMax — Social Media</span></div>
+        <div class="pf-caption">
+          <div class="pf-cap-title">EduMax — Social Growth</div>
+          <div class="pf-cap-tag">Social • 0 → 150K followers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ RESULTS / NUMBERS ════ -->
+<section id="results">
+  <div class="container">
+    <div class="results-inner">
+      <div class="results-text reveal">
+        <span class="tag tag-coral" style="margin-bottom:18px">By the numbers</span>
+        <h2 style="color:#fff;margin-bottom:16px">Numbers we're<br>happy to <em style="color:var(--coral);font-style:italic;font-weight:300">talk about</em></h2>
+        <p style="color:rgba(255,255,255,.6);margin-bottom:32px">We obsess over metrics that actually matter — revenue, leads, sales — not impressions and follower counts.</p>
+        <div class="results-nums">
+          <div class="rnum"><div class="rnum-val">500+</div><div class="rnum-lbl">Brands grown</div></div>
+          <div class="rnum"><div class="rnum-val">₹50Cr</div><div class="rnum-lbl">Client revenue generated</div></div>
+          <div class="rnum"><div class="rnum-val">98%</div><div class="rnum-lbl">Client retention rate</div></div>
+          <div class="rnum"><div class="rnum-val">8.4×</div><div class="rnum-lbl">Average Google Ads ROAS</div></div>
+        </div>
+      </div>
+      <div class="results-cards reveal">
+        <div class="rcard">
+          <div class="rcard-icon" style="background:rgba(255,95,61,.15)">📈</div>
+          <div class="rcard-text">
+            <strong>RetailPro — Organic Traffic</strong>
+            <span>5 months after onboarding</span>
+            <div class="bar-row"><div class="bar-fill" style="width:87%"></div></div>
+          </div>
+          <span class="rcard-arrow">+347%</span>
+        </div>
+        <div class="rcard">
+          <div class="rcard-icon" style="background:rgba(108,71,255,.15)">🎯</div>
+          <div class="rcard-text">
+            <strong>GrowthHub — Lead Volume</strong>
+            <span>Month 1 vs Month 6 on Meta Ads</span>
+            <div class="bar-row"><div class="bar-fill" style="width:92%"></div></div>
+          </div>
+          <span class="rcard-arrow">+500%</span>
+        </div>
+        <div class="rcard">
+          <div class="rcard-icon" style="background:rgba(0,201,167,.15)">💰</div>
+          <div class="rcard-text">
+            <strong>UrbanNest — Monthly Revenue</strong>
+            <span>Google Ads + SEO combined</span>
+            <div class="bar-row"><div class="bar-fill" style="width:78%"></div></div>
+          </div>
+          <span class="rcard-arrow">₹2Cr/mo</span>
+        </div>
+        <div class="rcard">
+          <div class="rcard-icon" style="background:rgba(255,190,11,.15)">🏆</div>
+          <div class="rcard-text">
+            <strong>FinPro — Ad Return on Spend</strong>
+            <span>Google Search Ads campaign</span>
+            <div class="bar-row"><div class="bar-fill" style="width:94%"></div></div>
+          </div>
+          <span class="rcard-arrow">9.2× ROAS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TESTIMONIALS ════ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-header center reveal">
+      <span class="tag tag-violet section-tag">Client love</span>
+      <h2 class="section-title">Don't take our word for it —<br>hear from <em>our clients</em></h2>
+    </div>
+    <div class="testi-wrap">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Our organic traffic grew by 340% in 5 months. We're ranking #1 for keywords I never thought we'd crack. The Nexora team is thorough, communicative, and actually delivers."</p>
+        <div class="testi-person">
+          <div class="testi-avatar" style="background:#6c47ff">RK</div>
+          <div>
+            <span class="tpname">Rohit Khanna</span>
+            <span class="tpco">CEO, TechVision India</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card featured reveal">
+        <div class="testi-stars"><span class="tstar">★★★★★</span></div>
+        <p class="testi-quote">"Switched to Nexora after being burned by another agency. Night and day difference. We went from a 2× ROAS to a consistent 9× — in 90 days. Real professionals who understand Indian markets."</p>
+        <div class="testi-person">
+          <div class="testi-avatar" style="background:var(--coral)">SP</div>
+          <div>
+            <span class="tpname">Sunita Prasad</span>
+            <span class="tpco">Founder, FinPro Solutions</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Instagram went from 2K to 85K in 6 months. More importantly, our online revenue doubled. Nexora doesn't just post content — they think about your business holistically."</p>
+        <div class="testi-person">
+          <div class="testi-avatar" style="background:#00c9a7">AM</div>
+          <div>
+            <span class="tpname">Aisha Mirza</span>
+            <span class="tpco">Co-founder, StyleCo</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="grid-column:1/-1;display:flex;align-items:center;gap:32px;padding:28px 36px">
+        <div style="flex:1">
+          <div class="testi-stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="testi-quote" style="margin-bottom:16px">"The new website Nexora built converts at 4.8% — triple what we had before. They didn't just make it look nice, they thought about every visitor's journey and built for conversions from the ground up."</p>
+          <div class="testi-person">
+            <div class="testi-avatar" style="background:#1a1a2e">VN</div>
+            <div>
+              <span class="tpname">Vikram Nair</span>
+              <span class="tpco">MD, UrbanNest Properties — E-commerce website project</span>
+            </div>
+          </div>
+        </div>
+        <div style="flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--coral-light);border-radius:var(--r-md);padding:24px 32px">
+          <span style="font-family:'Fraunces',serif;font-size:3rem;font-weight:700;color:var(--coral);line-height:1">4.8%</span>
+          <span style="font-size:.78rem;color:var(--ink-soft);text-align:center">Conversion rate<br>(was 1.6%)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ SERVICES DEEP DIVE ════ -->
+<section class="section" id="services-deep" style="background:var(--cream)">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag tag-coral section-tag">In more detail</span>
+      <h2 class="section-title">What you actually get<br>with each <em>service</em></h2>
+    </div>
+    <div class="deep-grid">
+      <div class="deep-card reveal">
+        <div class="deep-icon" style="background:#fff3f0">🔍</div>
+        <div class="deep-body">
+          <h4>Search Engine Optimisation (SEO)</h4>
+          <p>We audit your site, fix the technical issues that hold you back, create content your target customers are searching for, and build quality backlinks that move your rankings — sustainably.</p>
+          <div class="deep-tags">
+            <span class="dtag">Technical SEO</span>
+            <span class="dtag">Content Strategy</span>
+            <span class="dtag">Link Building</span>
+            <span class="dtag">Local SEO</span>
+          </div>
+        </div>
+      </div>
+      <div class="deep-card reveal">
+        <div class="deep-icon" style="background:#f0ecff">🎯</div>
+        <div class="deep-body">
+          <h4>Google Ads Management</h4>
+          <p>Search, Shopping, Display, and YouTube campaigns managed by certified Google Partners. We write the ads, set the bids, build the landing pages, and optimise weekly until the numbers are right.</p>
+          <div class="deep-tags">
+            <span class="dtag">Search Campaigns</span>
+            <span class="dtag">Google Shopping</span>
+            <span class="dtag">Remarketing</span>
+            <span class="dtag">YouTube Ads</span>
+          </div>
+        </div>
+      </div>
+      <div class="deep-card reveal">
+        <div class="deep-icon" style="background:#fdf2f8">📣</div>
+        <div class="deep-body">
+          <h4>Meta Ads (Facebook & Instagram)</h4>
+          <p>Creative campaigns with sharp audience targeting. We handle creative production, A/B testing, pixel setup, catalogue ads, and retargeting — built to bring real buyers to your business.</p>
+          <div class="deep-tags">
+            <span class="dtag">Creative Production</span>
+            <span class="dtag">Audience Targeting</span>
+            <span class="dtag">Catalogue Ads</span>
+            <span class="dtag">Retargeting</span>
+          </div>
+        </div>
+      </div>
+      <div class="deep-card reveal">
+        <div class="deep-icon" style="background:#e6fff9">💻</div>
+        <div class="deep-body">
+          <h4>Website Design & Development</h4>
+          <p>Fast, mobile-first websites designed around conversion. We plan the structure, design the pages, write the copy, build in WordPress or custom code, and make sure Google loves it from day one.</p>
+          <div class="deep-tags">
+            <span class="dtag">Landing Pages</span>
+            <span class="dtag">E-commerce</span>
+            <span class="dtag">WordPress</span>
+            <span class="dtag">Speed Optimisation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TEAM ════ -->
+<section class="section" id="team">
+  <div class="container">
+    <div class="section-header center reveal">
+      <span class="tag tag-violet section-tag">The team</span>
+      <h2 class="section-title">The people who'll<br>actually <em>work on your account</em></h2>
+      <p class="section-sub">No bait-and-switch. The experts you meet are the ones who work on your campaigns.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-face" style="--bg1:#f0ecff;--bg2:#ffe8e3">👨‍💼
+          <span class="team-role-pill">Founder</span>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Arjun Sharma</div>
+          <div class="team-title">CEO & Strategy Lead</div>
+          <div class="team-socials">
+            <a href="#" class="tsoc">in</a>
+            <a href="#" class="tsoc">tw</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-face" style="--bg1:#fdf2f8;--bg2:#f0ecff">👩‍💻
+          <span class="team-role-pill">SEO Lead</span>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Priya Mehta</div>
+          <div class="team-title">Head of Organic Growth</div>
+          <div class="team-socials">
+            <a href="#" class="tsoc">in</a>
+            <a href="#" class="tsoc">tw</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-face" style="--bg1:#e8f4ff;--bg2:#e6fff9">👨‍🎨
+          <span class="team-role-pill">Creative</span>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Rahul Kapoor</div>
+          <div class="team-title">Creative Director</div>
+          <div class="team-socials">
+            <a href="#" class="tsoc">in</a>
+            <a href="#" class="tsoc">ig</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-face" style="--bg1:#fffbeb;--bg2:#fff3f0">👩‍📊
+          <span class="team-role-pill">Ads Lead</span>
+        </div>
+        <div class="team-info">
+          <div class="team-name">Sneha Patel</div>
+          <div class="team-title">Performance Marketing Lead</div>
+          <div class="team-socials">
+            <a href="#" class="tsoc">in</a>
+            <a href="#" class="tsoc">tw</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ FAQ ════ -->
+<section class="section" id="faq" style="background:var(--cream)">
+  <div class="container">
+    <div class="faq-layout">
+      <div class="reveal">
+        <span class="tag tag-coral" style="margin-bottom:18px">FAQ</span>
+        <h2 class="section-title">Questions people<br>ask us <em>all the time</em></h2>
+        <p style="margin-bottom:32px;color:var(--ink-soft)">Honest, plain-English answers. If you have a different question, just ask us.</p>
+        <a href="#contact" class="btn btn-primary">Ask us anything →</a>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">How quickly will I see results?<span class="faq-chevron">▼</span></div>
+          <div class="faq-a"><div class="faq-a-inner">Paid ads (Google, Meta) typically show results in the first 2–4 weeks. SEO takes longer — expect meaningful movement in 3–4 months, with strong results in 6–12. We tell you this upfront and show you weekly data so you're never guessing.</div></div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">What makes you different from other agencies?<span class="faq-chevron">▼</span></div>
+          <div class="faq-a"><div class="faq-a-inner">Three things: we focus on revenue, not vanity metrics. We're completely transparent — you own your accounts, your data, your everything. And we assign real experts to your account, not junior staff after the pitch.</div></div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">Is there a minimum contract period?<span class="faq-chevron">▼</span></div>
+          <div class="faq-a"><div class="faq-a-inner">We recommend a 3-month commitment because that's genuinely how long it takes to see real results from any strategy. After that, it's month-to-month. We earn your business every month.</div></div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">How much ad budget do I need separately?<span class="faq-chevron">▼</span></div>
+          <div class="faq-a"><div class="faq-a-inner">Ad budget goes directly to Google/Meta — it's separate from our fees. For meaningful results, we suggest at least ₹50,000/month for paid ads. We help you allocate every rupee for maximum return.</div></div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">Will I get a dedicated point of contact?<span class="faq-chevron">▼</span></div>
+          <div class="faq-a"><div class="faq-a-inner">Yes — one account manager who knows your business, your goals, and picks up the phone. Plus a weekly check-in call and a live reporting dashboard so you always know what's happening.</div></div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">Do you work with businesses outside India?<span class="faq-chevron">▼</span></div>
+          <div class="faq-a"><div class="faq-a-inner">Absolutely. We have clients in the US, UK, UAE, and Australia. Our team works across time zones and you get the same quality of work — at India pricing, which is a significant advantage.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ PRICING ════ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-header center reveal">
+      <span class="tag tag-coral section-tag">Pricing</span>
+      <h2 class="section-title">Simple, honest pricing.<br><em>No surprises.</em></h2>
+      <p class="section-sub">All plans include a dedicated account manager, weekly reports, and real strategy — not just execution.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:960px;margin:0 auto">
+      <div style="border:1.5px solid var(--border);border-radius:var(--r-lg);padding:36px;transition:all .25s" class="reveal" onmouseover="this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.boxShadow='none'">
+        <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:16px">Starter</div>
+        <div style="font-family:'Fraunces',serif;font-size:2.6rem;font-weight:700;color:var(--ink);line-height:1;margin-bottom:4px">₹29,999<span style="font-size:1rem;color:var(--ink-faint);font-family:'Plus Jakarta Sans',sans-serif;font-weight:400">/mo</span></div>
+        <p style="font-size:.84rem;margin-bottom:24px;margin-top:8px">For businesses taking their first steps into digital marketing.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> SEO audit & on-page optimisation</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Google Ads setup & management</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> 2 social media platforms</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Monthly report & strategy call</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center;color:var(--ink-faint)"><span>–</span> Meta Ads campaigns</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center;color:var(--ink-faint)"><span>–</span> Website development</div>
+        </div>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Get started →</a>
+      </div>
+      <div style="border:2px solid var(--coral);border-radius:var(--r-lg);padding:36px;position:relative;background:#fff;box-shadow:var(--shadow-lg)" class="reveal">
+        <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--coral);color:#fff;font-size:.73rem;font-weight:700;padding:4px 18px;border-radius:var(--r-pill);letter-spacing:.06em;white-space:nowrap">★ Most Popular</div>
+        <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);margin-bottom:16px">Growth</div>
+        <div style="font-family:'Fraunces',serif;font-size:2.6rem;font-weight:700;color:var(--ink);line-height:1;margin-bottom:4px">₹59,999<span style="font-size:1rem;color:var(--ink-faint);font-family:'Plus Jakarta Sans',sans-serif;font-weight:400">/mo</span></div>
+        <p style="font-size:.84rem;margin-bottom:24px;margin-top:8px">For growing businesses ready to get serious about digital.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Everything in Starter</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Meta Ads (Facebook & Instagram)</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Full SEO (technical + content + links)</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Landing page design & CRO</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> 4 social platforms + content creation</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Weekly strategy calls</div>
+        </div>
+        <a href="#contact" class="btn btn-primary form-submit" style="justify-content:center">Start growing now →</a>
+      </div>
+      <div style="border:1.5px solid var(--border);border-radius:var(--r-lg);padding:36px;transition:all .25s" class="reveal" onmouseover="this.style.boxShadow='var(--shadow-md)'" onmouseout="this.style.boxShadow='none'">
+        <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:16px">Enterprise</div>
+        <div style="font-family:'Fraunces',serif;font-size:2.6rem;font-weight:700;color:var(--ink);line-height:1;margin-bottom:4px">₹1.2L<span style="font-size:1rem;color:var(--ink-faint);font-family:'Plus Jakarta Sans',sans-serif;font-weight:400">/mo</span></div>
+        <p style="font-size:.84rem;margin-bottom:24px;margin-top:8px">For ambitious companies that want to own their market.</p>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px">
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Everything in Growth</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Custom website development</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Brand identity & design system</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> YouTube & LinkedIn marketing</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> Email marketing automation</div>
+          <div style="font-size:.86rem;display:flex;gap:8px;align-items:center"><span style="color:#00c9a7;font-weight:700">✓</span> 24/7 priority support</div>
+        </div>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Talk to us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ CONTACT ════ -->
+<section class="section" id="contact" style="background:var(--cream)">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="tag tag-coral" style="margin-bottom:18px">Let's talk</span>
+        <h2 class="section-title">Ready to grow<br>your business <em>online?</em></h2>
+        <p style="margin-bottom:32px">Fill in the form and we'll get back to you within 4 hours with a tailored plan — and a free digital audit worth ₹15,000.</p>
+        <div class="cinfo-items">
+          <div class="ci">
+            <div class="ci-ico">📍</div>
+            <div class="ci-txt">
+              <strong>Office</strong>
+              <span>Attoor, Kanyakumari District, Tamilnadu, 629 177</span>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-ico">📞</div>
+            <div class="ci-txt">
+              <strong>Call or WhatsApp</strong>
+              <span>+91 6369455461 — Mon to Sat, 9 AM – 7 PM</span>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-ico">✉️</div>
+            <div class="ci-txt">
+              <strong>Email</strong>
+              <span>hello@nexoradigitals.com — reply in 4 hours</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="csoc">in</a>
+          <a href="#" class="csoc">f</a>
+          <a href="#" class="csoc">ig</a>
+          <a href="#" class="csoc">yt</a>
+          <a href="#" class="csoc">tw</a>
+        </div>
+      </div>
+      <div class="contact-form-box reveal">
+        <h3 style="font-family:'Fraunces',serif;font-size:1.3rem;margin-bottom:6px">Get your free strategy session</h3>
+        <p style="font-size:.85rem;margin-bottom:24px">Takes 2 minutes. We'll take it from there.</p>
+        <div class="form-pair">
+          <div class="fgroup"><label>Your name</label><input class="finput" type="text" placeholder="Rahul Sharma"></div>
+          <div class="fgroup"><label>Company name</label><input class="finput" type="text" placeholder="Your Company"></div>
+        </div>
+        <div class="form-pair">
+          <div class="fgroup"><label>Email address</label><input class="finput" type="email" placeholder="you@company.com"></div>
+          <div class="fgroup"><label>Phone / WhatsApp</label><input class="finput" type="tel" placeholder="+91 98765 43210"></div>
+        </div>
+        <div class="fgroup">
+          <label>Which service are you interested in?</label>
+          <select class="finput" style="cursor:pointer">
+            <option value="">Pick a service...</option>
+            <option>SEO</option>
+            <option>Google Ads</option>
+            <option>Meta Ads</option>
+            <option>Social Media</option>
+            <option>Website Design</option>
+            <option>Branding</option>
+            <option>Full-service package</option>
+          </select>
+        </div>
+        <div class="fgroup">
+          <label>What's your monthly marketing budget?</label>
+          <select class="finput" style="cursor:pointer">
+            <option value="">Select a range...</option>
+            <option>Under ₹50,000/month</option>
+            <option>₹50,000 – ₹1,00,000/month</option>
+            <option>₹1,00,000 – ₹3,00,000/month</option>
+            <option>₹3,00,000+/month</option>
+          </select>
+        </div>
+        <div class="fgroup">
+          <label>Anything you'd like us to know?</label>
+          <textarea class="finput" placeholder="Tell us about your business, your goals, or what hasn't worked before..."></textarea>
+        </div>
+        <button class="btn btn-primary form-submit" onclick="submitForm(this)" style="justify-content:center">Send my details — get free audit →</button>
+        <p style="font-size:.76rem;color:var(--ink-faint);margin-top:12px;text-align:center">🔒 We never share your information. Unsubscribe at any time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ FOOTER ════ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="footer-brand-name">Nexora<span>.</span></a>
+        <p>India's trusted digital marketing agency helping ambitious businesses grow smarter and scale faster — since 2025.</p>
+        <div class="footer-socials">
+          <a href="#" class="fsoc">in</a>
+          <a href="#" class="fsoc">f</a>
+          <a href="#" class="fsoc">ig</a>
+          <a href="#" class="fsoc">yt</a>
+          <a href="#" class="fsoc">tw</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul class="footer-links">
+          <li><a href="#">SEO Optimisation</a></li>
+          <li><a href="#">Google Ads</a></li>
+          <li><a href="#">Meta Ads</a></li>
+          <li><a href="#">Social Media</a></li>
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">Branding</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#portfolio">Our Work</a></li>
+          <li><a href="#testimonials">Client Stories</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Get in Touch</h5>
+        <ul class="footer-links">
+          <li><a href="tel:+916369455461">+91 6369455461</a></li>
+          <li><a href="mailto:hello@nexoradigitals.com">hello@nexoradigitals.com</a></li>
+          <li><a href="#">Mumbai, India</a></li>
+          <li><a href="#">Mon–Sat, 9AM–7PM</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Nexora Digitals. All rights reserved.</span>
+      <span>Made with care in Tamilnadu, India 🇮🇳</span>
+      <span>Google Premier Partner · Meta Blueprint Certified</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Nav scroll
+const nav = document.getElementById('nav');
+const scrollBar = document.getElementById('scroll-bar');
+const backTop = document.getElementById('back-top');
+window.addEventListener('scroll', () => {
+  const s = window.scrollY, t = document.documentElement.scrollHeight - innerHeight;
+  scrollBar.style.width = (s/t*100)+'%';
+  nav.classList.toggle('stuck', s > 60);
+  backTop.classList.toggle('show', s > 400);
+});
+
+// Reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach((e,i) => { if(e.isIntersecting) { setTimeout(()=>e.target.classList.add('in'), i*80); observer.unobserve(e.target); }});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Bar fills on scroll
+const barObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.style.width); barObs.unobserve(e.target); }});
+},{threshold:.5});
+document.querySelectorAll('#results').forEach(el => barObs.observe(el));
+
+// Portfolio filter
+function filterPf(cat, btn) {
+  document.querySelectorAll('.pf-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.pf-item').forEach(item => {
+    const show = cat==='all' || item.dataset.cat===cat;
+    item.style.transition = 'opacity .35s, transform .35s';
+    item.style.opacity = show ? '1' : '0.25';
+    item.style.transform = show ? 'scale(1)' : 'scale(.97)';
+    item.style.pointerEvents = show ? 'auto' : 'none';
+  });
+}
+
+// FAQ
+function toggleFaq(item) {
+  const open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if(!open) item.classList.add('open');
+}
+
+// Mobile menu
+function toggleMob() {
+  document.getElementById('mobMenu').classList.toggle('open');
+}
+function closeMob() {
+  document.getElementById('mobMenu').classList.remove('open');
+}
+
+
+// Form
+function submitForm(btn) {
+  btn.textContent = '✓ Sent! We\'ll be in touch within 4 hours.';
+  btn.style.background = '#00c9a7';
+  btn.disabled = true;
+}
+document.getElementById("contactForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const response = await fetch("http://localhost:5000/contact", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            name: document.getElementById("name").value,
+            email: document.getElementById("email").value
+        })
+    });
+
+    const data = await response.json();
+    alert(data.message);
+});
+<button onclick="testBackend()">Test Backend</button>
+
+
+function testBackend() {
+  fetch("http://localhost:5000")
+    .then(res => res.text())
+    .then(data => {
+      alert(data);
+    })
+    .catch(err => {
+      console.error(err);
+      alert("Backend Connection Failed");
+    });
+}
+
+</script>
+</body>
+</html>
